@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1060,
-  "str": "4.18.30-admin-xd",
-  "path": "https://gofile.io/d/kAINgdUS",
+  "version": 1061,
+  "str": "4.18.31-admin-vio",
+  "path": "https://gofile.io/d/2SzDhPjY",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/kAINgdUS",
-  "url": "https://gofile.io/d/kAINgdUS",
+  "manual_update_url": "https://gofile.io/d/2SzDhPjY",
+  "url": "https://gofile.io/d/2SzDhPjY",
   "patches": {}
  },
  "urls": {
