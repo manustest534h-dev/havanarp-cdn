@@ -1,12 +1,12 @@
 {
-  "version": "4.18.11-v1036",
-  "versionCode": 1036,
-  "tag": "v1036",
-  "name": "HavanaRP 4.18.11",
-  "published_at": "2026-11-27T14:49:22Z",
-  "size": 172132528,
-  "sha256": "2a9dacd4ec0ef2dc33ca21f5065d0944bcebe24e14e9cb3e1837a18f42eb8386",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1036/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1036",
-  "notes": "تحديث «تداول»: صفقات بمدة ثابتة + قسم الأخبار + إصلاح اختفاء التطبيق"
+  "version": "4.18.12-v1037",
+  "versionCode": 1037,
+  "tag": "v1037",
+  "name": "HavanaRP 4.18.12",
+  "published_at": "2026-11-28T13:34:47Z",
+  "size": 172173480,
+  "sha256": "098e1cbefb307c2235efe9f6fd42af44c870ae45a63ba50ef93d70e8a1c85ad3",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1037/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1037",
+  "notes": "تحديث: توب 100 بالتداول + نظام المخالفات التلقائي وقائمة المطلوبين الجديدة + إصلاحات"
 }
