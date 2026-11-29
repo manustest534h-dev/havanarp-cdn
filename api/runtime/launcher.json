@@ -1,12 +1,12 @@
 {
-  "version": "4.18.14-v1039",
-  "versionCode": 1039,
-  "tag": "v1039",
-  "name": "HavanaRP 4.18.14",
-  "published_at": "2026-11-29T06:32:27Z",
-  "size": 172189981,
-  "sha256": "88b5a506e40225ac8c2cb79f14573375239acee4e2085dfe08f4f935402e3754",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1039/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1039",
-  "notes": "تحديث: حرارة ولاق أقل، اللعبة ما بتستهلك المعالج بالخلفية، إصلاح انقطاع الاتصال بعد تصغير اللعبة"
+  "version": "4.18.15-v1040",
+  "versionCode": 1040,
+  "tag": "v1040",
+  "name": "HavanaRP 4.18.15",
+  "published_at": "2026-11-29T13:29:24Z",
+  "size": 172185878,
+  "sha256": "466f90d36b64bbacc5c26e889f67913cbddb2479e4939139de8d1f97b0934923",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1040/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1040",
+  "notes": "تحديث: إصلاح اللاق والتقطيع وانخفاض الفريمات اللي صار بعد تحديث اليوم"
 }
