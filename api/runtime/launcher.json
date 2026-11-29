@@ -1,12 +1,12 @@
 {
-  "version": "4.18.12-v1037",
-  "versionCode": 1037,
-  "tag": "v1037",
-  "name": "HavanaRP 4.18.12",
-  "published_at": "2026-11-28T13:34:47Z",
-  "size": 172173480,
-  "sha256": "098e1cbefb307c2235efe9f6fd42af44c870ae45a63ba50ef93d70e8a1c85ad3",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1037/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1037",
-  "notes": "تحديث: توب 100 بالتداول + نظام المخالفات التلقائي وقائمة المطلوبين الجديدة + إصلاحات"
+  "version": "4.18.13-v1038",
+  "versionCode": 1038,
+  "tag": "v1038",
+  "name": "HavanaRP 4.18.13",
+  "published_at": "2026-11-29T05:36:51Z",
+  "size": 172181775,
+  "sha256": "5262c1a7e411ba9285b6056226503f374baa9a9da11eabfc2fa6a1f68b7eea13",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1038/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1038",
+  "notes": "تحديث: إصلاح الشاشة السوداء بعد إعادة الاتصال + إصلاح الجلسات المعلقة"
 }
