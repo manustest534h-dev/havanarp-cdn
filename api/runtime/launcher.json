@@ -1,12 +1,12 @@
 {
-  "version": "4.18.18-v1043",
-  "versionCode": 1043,
-  "tag": "v1043",
-  "name": "HavanaRP 4.18.18",
-  "published_at": "2026-12-02T15:22:14Z",
-  "size": 172259720,
-  "sha256": "0b73de150f2ee51fea7cfc748ff0e7d47e5642599c4e307c664056e05281d931",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1043/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1043",
-  "notes": "تحديث: حروب العائلات ومناطق العائلات"
+  "version": "4.18.17-v1042",
+  "versionCode": 1042,
+  "tag": "v1042",
+  "name": "HavanaRP 4.18.17",
+  "published_at": "2026-12-02T11:07:52Z",
+  "size": 172198284,
+  "sha256": "0fa5ff75347b4806b82f5b37c7b029fe932d4734fa645388151f6cb5b5a00bd5",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1042/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1042",
+  "notes": "تحديث: تنظيف مساحة التخزين وتقليل اللاق وإصلاح الكراشات"
 }
