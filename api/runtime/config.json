@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1064,
-  "str": "4.18.33-admin-fam",
-  "path": "https://gofile.io/d/rKppT5C2",
+  "version": 1065,
+  "str": "4.18.34-admin-bag",
+  "path": "https://gofile.io/d/VHRYmqEy",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/rKppT5C2",
-  "url": "https://gofile.io/d/rKppT5C2",
+  "manual_update_url": "https://gofile.io/d/VHRYmqEy",
+  "url": "https://gofile.io/d/VHRYmqEy",
   "patches": {}
  },
  "urls": {
