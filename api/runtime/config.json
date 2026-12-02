@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1065,
-  "str": "4.18.34-admin-bag",
-  "path": "https://gofile.io/d/VHRYmqEy",
+  "version": 1066,
+  "str": "4.18.35-admin-thirst",
+  "path": "https://gofile.io/d/SBEC7BWZ",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/VHRYmqEy",
-  "url": "https://gofile.io/d/VHRYmqEy",
+  "manual_update_url": "https://gofile.io/d/SBEC7BWZ",
+  "url": "https://gofile.io/d/SBEC7BWZ",
   "patches": {}
  },
  "urls": {
