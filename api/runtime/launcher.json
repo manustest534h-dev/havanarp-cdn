@@ -1,12 +1,12 @@
 {
-  "version": "4.18.16-v1041",
-  "versionCode": 1041,
-  "tag": "v1041",
-  "name": "HavanaRP 4.18.16",
-  "published_at": "2026-11-29T13:57:48Z",
-  "size": 172185868,
-  "sha256": "7f12144f4a0c8a4697a24a8fabddeb7f53c8e8a8241c66410674fdeae0af75c7",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1041/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1041",
-  "notes": "تحديث: إصلاح اللاق والتقطيع وانخفاض الفريمات وسخونة الجهاز"
+  "version": "4.18.17-v1042",
+  "versionCode": 1042,
+  "tag": "v1042",
+  "name": "HavanaRP 4.18.17",
+  "published_at": "2026-12-02T11:07:52Z",
+  "size": 172198284,
+  "sha256": "0fa5ff75347b4806b82f5b37c7b029fe932d4734fa645388151f6cb5b5a00bd5",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1042/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1042",
+  "notes": "تحديث: تنظيف مساحة التخزين وتقليل اللاق وإصلاح الكراشات"
 }
