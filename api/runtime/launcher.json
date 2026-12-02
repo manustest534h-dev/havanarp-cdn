@@ -1,12 +1,12 @@
 {
-  "version": "4.18.18-v1043",
-  "versionCode": 1043,
-  "tag": "v1043",
-  "name": "HavanaRP 4.18.18",
-  "published_at": "2026-12-02T15:26:20Z",
-  "size": 172259720,
-  "sha256": "0b73de150f2ee51fea7cfc748ff0e7d47e5642599c4e307c664056e05281d931",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1043/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1043",
-  "notes": "تحديث: حروب العائلات ومناطق العائلات"
+  "version": "4.18.19-v1044",
+  "versionCode": 1044,
+  "tag": "v1044",
+  "name": "HavanaRP 4.18.19",
+  "published_at": "2026-12-02T19:35:48Z",
+  "size": 172259615,
+  "sha256": "5073f4758cdc3c0bd3cb9d540154b4a4e31d0d857271d0495f6bc8dae61dcef2",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1044/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1044",
+  "notes": "تحديث: إصلاح التعليق على شاشة جاري الاتصال بالسيرفر"
 }
