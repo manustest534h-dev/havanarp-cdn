@@ -1,12 +1,12 @@
 {
-  "version": "4.18.20-v1045",
-  "versionCode": 1045,
-  "tag": "v1045",
-  "name": "HavanaRP 4.18.20",
-  "published_at": "2026-12-03T05:57:44Z",
-  "size": 171305593,
-  "sha256": "c22128358b592ef835cb219df089079fe037d650a095b4569fd6a2ade3edde23",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1045/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1045",
-  "notes": "تحديث: حقيبة جديدة وأيقونات جديدة، 5 إكسسوارات، نظام العطش"
+  "version": "4.18.21-v1046",
+  "versionCode": 1046,
+  "tag": "v1046",
+  "name": "HavanaRP 4.18.21",
+  "published_at": "2026-12-03T07:33:48Z",
+  "size": 171519965,
+  "sha256": "42c8f4964ec68298f9c7446e05f6c6402fb13cba34f64b0f37a985655cbe40bc",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1046/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1046",
+  "notes": "تحديث: لوحة العائلة الجديدة، أسرع وأوضح، ومستوى 2 تلقائي للعائلات من 10 أعضاء"
 }
