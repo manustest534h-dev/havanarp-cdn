@@ -1,12 +1,12 @@
 {
-  "version": "4.18.23-v1048",
-  "versionCode": 1048,
-  "tag": "v1048",
-  "name": "HavanaRP 4.18.23",
-  "published_at": "2026-12-03T18:08:44Z",
-  "size": 172225621,
-  "sha256": "3753c5bd5363e9f7f0eada383f867c3f1d6ad2531e46a10edda65af2cd6b9784",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1048/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1048",
-  "notes": "تحديث: إصلاح كراشات اللعبة وتحسين الثبات وتخفيف حرارة الجوال"
+  "version": "4.18.24-v1049",
+  "versionCode": 1049,
+  "tag": "v1049",
+  "name": "HavanaRP 4.18.24",
+  "published_at": "2026-12-03T22:45:51Z",
+  "size": 172219356,
+  "sha256": "ff3acc3efa0dc8e5cc970b0d3ad591660e904a105e3f7d2f888c08a7d0e35b6d",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1049/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1049",
+  "notes": "تحديث: إصلاح صور السيارات بعد التعديل وأسماء السيارات عند البيع وسعر خانة العائلة"
 }
