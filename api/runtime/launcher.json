@@ -1,12 +1,12 @@
 {
-  "version": "4.18.19-v1044",
-  "versionCode": 1044,
-  "tag": "v1044",
-  "name": "HavanaRP 4.18.19",
-  "published_at": "2026-12-02T19:35:48Z",
-  "size": 172259615,
-  "sha256": "5073f4758cdc3c0bd3cb9d540154b4a4e31d0d857271d0495f6bc8dae61dcef2",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1044/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1044",
-  "notes": "تحديث: إصلاح التعليق على شاشة جاري الاتصال بالسيرفر"
+  "version": "4.18.20-v1045",
+  "versionCode": 1045,
+  "tag": "v1045",
+  "name": "HavanaRP 4.18.20",
+  "published_at": "2026-12-03T05:57:44Z",
+  "size": 171305593,
+  "sha256": "c22128358b592ef835cb219df089079fe037d650a095b4569fd6a2ade3edde23",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1045/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1045",
+  "notes": "تحديث: حقيبة جديدة وأيقونات جديدة، 5 إكسسوارات، نظام العطش"
 }
