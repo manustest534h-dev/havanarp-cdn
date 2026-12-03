@@ -1,12 +1,12 @@
 {
-  "version": "4.18.21-v1046",
-  "versionCode": 1046,
-  "tag": "v1046",
-  "name": "HavanaRP 4.18.21",
-  "published_at": "2026-12-03T07:33:48Z",
-  "size": 171519965,
-  "sha256": "42c8f4964ec68298f9c7446e05f6c6402fb13cba34f64b0f37a985655cbe40bc",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1046/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1046",
-  "notes": "تحديث: لوحة العائلة الجديدة، أسرع وأوضح، ومستوى 2 تلقائي للعائلات من 10 أعضاء"
+  "version": "4.18.22-v1047",
+  "versionCode": 1047,
+  "tag": "v1047",
+  "name": "HavanaRP 4.18.22",
+  "published_at": "2026-12-03T10:58:54Z",
+  "size": 172226345,
+  "sha256": "390dbed534bab96ba23d5413af0f6be90018d9c8c9760d0ad8ba7f96e7ac2447",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1047/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1047",
+  "notes": "تحديث: لوحة العائلة بتصميم جديد وأخف، بتفتح من أول ضغطة، صور السيارات وشخصية القائد"
 }
