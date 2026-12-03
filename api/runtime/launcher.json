@@ -1,12 +1,12 @@
 {
-  "version": "4.18.22-v1047",
-  "versionCode": 1047,
-  "tag": "v1047",
-  "name": "HavanaRP 4.18.22",
-  "published_at": "2026-12-03T10:58:54Z",
-  "size": 172226345,
-  "sha256": "390dbed534bab96ba23d5413af0f6be90018d9c8c9760d0ad8ba7f96e7ac2447",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1047/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1047",
-  "notes": "تحديث: لوحة العائلة بتصميم جديد وأخف، بتفتح من أول ضغطة، صور السيارات وشخصية القائد"
+  "version": "4.18.23-v1048",
+  "versionCode": 1048,
+  "tag": "v1048",
+  "name": "HavanaRP 4.18.23",
+  "published_at": "2026-12-03T18:08:44Z",
+  "size": 172225621,
+  "sha256": "3753c5bd5363e9f7f0eada383f867c3f1d6ad2531e46a10edda65af2cd6b9784",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1048/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1048",
+  "notes": "تحديث: إصلاح كراشات اللعبة وتحسين الثبات وتخفيف حرارة الجوال"
 }
