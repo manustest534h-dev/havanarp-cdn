@@ -1,12 +1,12 @@
 {
-  "version": "4.18.24-v1049",
-  "versionCode": 1049,
-  "tag": "v1049",
-  "name": "HavanaRP 4.18.24",
-  "published_at": "2026-12-03T22:45:51Z",
-  "size": 172219356,
-  "sha256": "ff3acc3efa0dc8e5cc970b0d3ad591660e904a105e3f7d2f888c08a7d0e35b6d",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1049/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1049",
-  "notes": "تحديث: إصلاح صور السيارات بعد التعديل وأسماء السيارات عند البيع وسعر خانة العائلة"
+  "version": "4.18.25-v1050",
+  "versionCode": 1050,
+  "tag": "v1050",
+  "name": "HavanaRP 4.18.25",
+  "published_at": "2026-12-06T15:48:10Z",
+  "size": 172163919,
+  "sha256": "ba39b40033a8df398de3ab2815abae8b3c40f813019b8793990ffa4f1e5aeab5",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1050/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1050",
+  "notes": "تحديث: حذف التداول وإصلاحات الشرطة والكراشات"
 }
