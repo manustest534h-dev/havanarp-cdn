@@ -1,12 +1,12 @@
 {
-  "version": "4.18.25-v1050",
-  "versionCode": 1050,
-  "tag": "v1050",
-  "name": "HavanaRP 4.18.25",
-  "published_at": "2026-12-06T15:48:10Z",
-  "size": 172163919,
-  "sha256": "ba39b40033a8df398de3ab2815abae8b3c40f813019b8793990ffa4f1e5aeab5",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1050/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1050",
-  "notes": "تحديث: حذف التداول وإصلاحات الشرطة والكراشات"
+  "version": "4.18.26-v1051",
+  "versionCode": 1051,
+  "tag": "v1051",
+  "name": "HavanaRP 4.18.26",
+  "published_at": "2026-12-06T16:28:07Z",
+  "size": 172162886,
+  "sha256": "9c76ca960a6c7b16499be0adedeb56e6c9e0f0ff2f477cd083d89edb12918071",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1051/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1051",
+  "notes": "تحديث: رجوع سيارات الشرطة القديمة بقائمة كراج الشرطة"
 }
