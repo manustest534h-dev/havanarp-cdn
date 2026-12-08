@@ -1,12 +1,12 @@
 {
-  "version": "4.18.27-v1052",
-  "versionCode": 1052,
-  "tag": "v1052",
-  "name": "HavanaRP 4.18.27",
-  "published_at": "2026-12-06T19:09:07Z",
-  "size": 172162657,
-  "sha256": "f63ca11179f92827cdda34eb01d60254f07a5845690020d743018a9f058d30be",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1052/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1052",
+  "version": "4.18.28-v1053",
+  "versionCode": 1053,
+  "tag": "v1053",
+  "name": "HavanaRP 4.18.28",
+  "published_at": "2026-12-08T12:01:13Z",
+  "size": 172162501,
+  "sha256": "36a2d4c6624adade5cde961bcff5dc622dc54afb8dcade301354e7d691b37494",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1053/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1053",
   "notes": "تحديث: إصلاح كراشات اللعبة"
 }
