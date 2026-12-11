@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1071,
-  "str": "4.18.40-admin-xm",
-  "path": "https://gofile.io/d/Jaqu0ft2",
+  "version": 1072,
+  "str": "4.18.41-admin-xm",
+  "path": "https://gofile.io/d/s9yrP31x",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/Jaqu0ft2",
-  "url": "https://gofile.io/d/Jaqu0ft2",
+  "manual_update_url": "https://gofile.io/d/s9yrP31x",
+  "url": "https://gofile.io/d/s9yrP31x",
   "patches": {}
  },
  "urls": {
