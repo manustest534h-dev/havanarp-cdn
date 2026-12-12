@@ -1,12 +1,12 @@
 {
-  "version": "4.18.28-v1053",
-  "versionCode": 1053,
-  "tag": "v1053",
-  "name": "HavanaRP 4.18.28",
-  "published_at": "2026-12-08T12:01:13Z",
-  "size": 172162501,
-  "sha256": "36a2d4c6624adade5cde961bcff5dc622dc54afb8dcade301354e7d691b37494",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1053/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1053",
-  "notes": "تحديث: إصلاح كراشات اللعبة"
+  "version": "4.18.29-v1054",
+  "versionCode": 1054,
+  "tag": "v1054",
+  "name": "HavanaRP 4.18.29",
+  "published_at": "2026-12-12T09:14:55Z",
+  "size": 177539236,
+  "sha256": "472245ea9f650cab18b393d857c874515fa87476248527fdd153eb7d49263ab1",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1054/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1054",
+  "notes": "تحديث: فعالية الكريسماس في هافانا + إصلاحات"
 }
