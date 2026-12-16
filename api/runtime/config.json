@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1078,
-  "str": "4.18.47-admin-clash",
-  "path": "https://gofile.io/d/p3GO9Tch",
+  "version": 1079,
+  "str": "4.18.48-admin-clash",
+  "path": "https://gofile.io/d/CfBX7LKn",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/p3GO9Tch",
-  "url": "https://gofile.io/d/p3GO9Tch",
+  "manual_update_url": "https://gofile.io/d/CfBX7LKn",
+  "url": "https://gofile.io/d/CfBX7LKn",
   "patches": {}
  },
  "urls": {
