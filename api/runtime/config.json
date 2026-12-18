@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1099,
-  "str": "4.18.65-admin-ui",
-  "path": "https://gofile.io/d/NKilWumG",
+  "version": 1101,
+  "str": "4.18.67-admin-ui",
+  "path": "https://gofile.io/d/NNoV65Z1",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/NKilWumG",
-  "url": "https://gofile.io/d/NKilWumG",
+  "manual_update_url": "https://gofile.io/d/NNoV65Z1",
+  "url": "https://gofile.io/d/NNoV65Z1",
   "patches": {}
  },
  "urls": {
