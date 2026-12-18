@@ -1,12 +1,12 @@
 {
-  "version": "4.18.31-v1056",
-  "versionCode": 1056,
-  "tag": "v1056",
-  "name": "HavanaRP 4.18.31",
-  "published_at": "2026-12-17T11:47:57Z",
-  "size": 178600755,
-  "sha256": "6e023abf5b266d4bde3a2c51c93e7ef0f5ce5220585c40c0b1a9fc93789c7997",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1056/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1056",
-  "notes": "تحديث: لوس سانتوس كلاش"
+  "version": "4.18.32-v1057",
+  "versionCode": 1057,
+  "tag": "v1057",
+  "name": "HavanaRP 4.18.32",
+  "published_at": "2026-12-18T00:55:29Z",
+  "size": 178641775,
+  "sha256": "cdcb1f798b3f29d7dc249b63862e5938969d9531ab568712f9fef1fa12da39b3",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1057/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1057",
+  "notes": "إصلاح توقف اللعبة أثناء التحميل والشاشة السوداء"
 }
