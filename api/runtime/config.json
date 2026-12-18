@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1097,
-  "str": "4.18.63-admin-crash",
-  "path": "https://gofile.io/d/qvKW1VBO",
+  "version": 1098,
+  "str": "4.18.64-admin-ui",
+  "path": "https://gofile.io/d/sVhZkJ40",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/qvKW1VBO",
-  "url": "https://gofile.io/d/qvKW1VBO",
+  "manual_update_url": "https://gofile.io/d/sVhZkJ40",
+  "url": "https://gofile.io/d/sVhZkJ40",
   "patches": {}
  },
  "urls": {

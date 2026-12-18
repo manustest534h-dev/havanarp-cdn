@@ -1,9 +1,9 @@
 {
- "version": "4.18.63-admin-crash",
- "versionCode": 1097,
- "tag": "admin-1097",
- "name": "HavanaRP ADMIN 4.18.63-admin-crash",
- "url": "https://gofile.io/d/qvKW1VBO",
- "release_url": "https://gofile.io/d/qvKW1VBO",
+ "version": "4.18.64-admin-ui",
+ "versionCode": 1098,
+ "tag": "admin-1098",
+ "name": "HavanaRP ADMIN 4.18.64-admin-ui",
+ "url": "https://gofile.io/d/sVhZkJ40",
+ "release_url": "https://gofile.io/d/sVhZkJ40",
  "notes": "ADMIN/TEST build - server 195.18.27.226:2402"
 }
