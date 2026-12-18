@@ -1,12 +1,12 @@
 {
-  "version": "4.18.32-v1057",
-  "versionCode": 1057,
-  "tag": "v1057",
-  "name": "HavanaRP 4.18.32",
-  "published_at": "2026-12-18T00:55:29Z",
-  "size": 178641775,
-  "sha256": "cdcb1f798b3f29d7dc249b63862e5938969d9531ab568712f9fef1fa12da39b3",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1057/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1057",
-  "notes": "إصلاح توقف اللعبة أثناء التحميل والشاشة السوداء"
+  "version": "4.18.33-v1058",
+  "versionCode": 1058,
+  "tag": "v1058",
+  "name": "HavanaRP 4.18.33",
+  "published_at": "2026-12-18T10:09:01Z",
+  "size": 187997091,
+  "sha256": "69951ac9cf6c59bc4aed04140606fb1c7daae4f635505c697d5b740ff0ed6334",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1058/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1058",
+  "notes": "واجهة تشغيل جديدة: مشهد بداية متحرك وموسيقى وإعدادات أبسط ودخول أسرع للسيرفر"
 }
