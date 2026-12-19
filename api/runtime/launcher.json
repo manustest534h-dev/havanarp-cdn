@@ -1,12 +1,12 @@
 {
-  "version": "4.18.34-v1059",
-  "versionCode": 1059,
-  "tag": "v1059",
-  "name": "HavanaRP 4.18.34",
-  "published_at": "2026-12-18T12:44:17Z",
-  "size": 188001119,
-  "sha256": "f4e8bef42ffb8994ac4fa74f8666449769990c2d650d2dadee29df3d79be51b4",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1059/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1059",
-  "notes": "عدد اللاعبين يظهر مباشرة في اللانشر، تشغيل أنعم للعبة، ثبات أعلى، ومنطقة بحث الشرطة مثل GTA V"
+  "version": "4.18.35-v1060",
+  "versionCode": 1060,
+  "tag": "v1060",
+  "name": "HavanaRP 4.18.35",
+  "published_at": "2026-12-19T05:37:39Z",
+  "size": 188025686,
+  "sha256": "e44d56a77faf731f767eaeb8b5c683be4f4c3a0c52794e3b02f2aea0a7b48499",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1060/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1060",
+  "notes": "التصويب الجديد في Los Santos Clash صار يشتغل على أجهزة 32-bit مثل أجهزة 64-bit تماما"
 }
