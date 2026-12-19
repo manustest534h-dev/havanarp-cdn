@@ -1,58 +1,58 @@
 {
-  "config_version": 1,
-  "apk": {
-    "version": 1061,
-    "str": "4.18.36-v1061",
-    "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
-    "auto_update": true,
-    "manual_update": true,
-    "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
-    "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
-    "patches": {
-      "1060": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp-1060-1061.patch",
-        "size": 567500,
-        "sha256": "f618c65447651b5ee8b940046e05552214efb9ae0ba642b7ee428c41155852df",
-        "sha256_base": "e44d56a77faf731f767eaeb8b5c683be4f4c3a0c52794e3b02f2aea0a7b48499",
-        "size_base": 188025686,
-        "sha256_out": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
-        "size_out": 188070556,
-        "to": 1061
-      },
-      "1059": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp-1059-1061.patch",
-        "size": 585860,
-        "sha256": "f8837169f00129a18d5f29c48dee0b1b6d64bf4ceb00d59d3cd3f09b9b562fde",
-        "sha256_base": "f4e8bef42ffb8994ac4fa74f8666449769990c2d650d2dadee29df3d79be51b4",
-        "size_base": 188001119,
-        "sha256_out": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
-        "size_out": 188070556,
-        "to": 1061
-      }
-    }
-  },
-  "urls": {
-    "URL_HOST": "https://igta-online.my-fastdl.com/ONLINERP/prod/files",
-    "URL_UPDATE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/update/${version}/update_${version}.json",
-    "URL_NEWS": "news.json",
-    "URL_HELP": "help.json",
-    "URL_ONLINE_API": "https://api.onlinerp.com/v1/servers",
-    "URL_DONATE_API": "https://api.gta-mobile.ru/oldAPI/donate_api.php",
-    "URL_SITE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/runtime",
-    "URL_VK": "https://vk.com/online_samp",
-    "URL_YOUTUBE": "https://www.youtube.com/channel/UCCzB4ySWiZfRvApMU2CTfEA",
-    "URL_INSTAGRAM": "https://www.instagram.com/online_samp",
-    "URL_SUPPORT": "https://vk.me/android_client",
-    "URL_TELEGRAM": "https://t.me/onlinerp_channel",
-    "URL_SHOP": "https://gta-mobile.ru/donate"
-  },
-  "msgs": [],
-  "_admin": {
-    "maintenance": {
-      "enabled": false,
-      "title": "السيرفر تحت الصيانة",
-      "text": "نعتذر، صيانة حالياً",
-      "button": "تم"
-    }
+ "config_version": 1,
+ "apk": {
+  "version": 1061,
+  "str": "4.18.36-v1061",
+  "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
+  "auto_update": true,
+  "manual_update": true,
+  "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
+  "patches": {
+   "1060": {
+    "url": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/bef60f7132d779a22169dd4b2c515d4645706e73/patch/HavanaRp-1060-1061.patch",
+    "size": 567500,
+    "sha256": "f618c65447651b5ee8b940046e05552214efb9ae0ba642b7ee428c41155852df",
+    "sha256_base": "e44d56a77faf731f767eaeb8b5c683be4f4c3a0c52794e3b02f2aea0a7b48499",
+    "size_base": 188025686,
+    "sha256_out": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
+    "size_out": 188070556,
+    "to": 1061
+   },
+   "1059": {
+    "url": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/bef60f7132d779a22169dd4b2c515d4645706e73/patch/HavanaRp-1059-1061.patch",
+    "size": 585860,
+    "sha256": "f8837169f00129a18d5f29c48dee0b1b6d64bf4ceb00d59d3cd3f09b9b562fde",
+    "sha256_base": "f4e8bef42ffb8994ac4fa74f8666449769990c2d650d2dadee29df3d79be51b4",
+    "size_base": 188001119,
+    "sha256_out": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
+    "size_out": 188070556,
+    "to": 1061
+   }
   }
+ },
+ "urls": {
+  "URL_HOST": "https://igta-online.my-fastdl.com/ONLINERP/prod/files",
+  "URL_UPDATE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/update/${version}/update_${version}.json",
+  "URL_NEWS": "news.json",
+  "URL_HELP": "help.json",
+  "URL_ONLINE_API": "https://api.onlinerp.com/v1/servers",
+  "URL_DONATE_API": "https://api.gta-mobile.ru/oldAPI/donate_api.php",
+  "URL_SITE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/runtime",
+  "URL_VK": "https://vk.com/online_samp",
+  "URL_YOUTUBE": "https://www.youtube.com/channel/UCCzB4ySWiZfRvApMU2CTfEA",
+  "URL_INSTAGRAM": "https://www.instagram.com/online_samp",
+  "URL_SUPPORT": "https://vk.me/android_client",
+  "URL_TELEGRAM": "https://t.me/onlinerp_channel",
+  "URL_SHOP": "https://gta-mobile.ru/donate"
+ },
+ "msgs": [],
+ "_admin": {
+  "maintenance": {
+   "enabled": false,
+   "title": "السيرفر تحت الصيانة",
+   "text": "نعتذر، صيانة حالياً",
+   "button": "تم"
+  }
+ }
 }
