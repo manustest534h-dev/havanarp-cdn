@@ -1,0 +1,15 @@
+{
+ "v": 1,
+ "details": "العب مدينة هافانا",
+ "large_text": "HavanaRP",
+ "button_label": "ديسكورد",
+ "button_url": "https://discord.gg/hvrp",
+ "override": "",
+ "icons": {},
+ "large_image": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/branding/discord/4abb13ef4b6710d98d1584ee1c3c35f5.png",
+ "asset_keys": {
+  "4abb13ef4b6710d98d1584ee1c3c35f5": "hv_icon_p_xmas",
+  "19e70fdb6725d983f197698e9ba2f7ab": "hv_icon_a_xmas"
+ },
+ "asset_key": "hv_icon_p_xmas"
+}
