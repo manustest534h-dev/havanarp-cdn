@@ -1,12 +1,12 @@
 {
-  "version": "4.18.35-v1060",
-  "versionCode": 1060,
-  "tag": "v1060",
-  "name": "HavanaRP 4.18.35",
-  "published_at": "2026-12-19T05:37:39Z",
-  "size": 188025686,
-  "sha256": "e44d56a77faf731f767eaeb8b5c683be4f4c3a0c52794e3b02f2aea0a7b48499",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1060/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1060",
-  "notes": "التصويب الجديد في Los Santos Clash صار يشتغل على أجهزة 32-bit مثل أجهزة 64-bit تماما"
+  "version": "4.18.36-v1061",
+  "versionCode": 1061,
+  "tag": "v1061",
+  "name": "HavanaRP 4.18.36",
+  "published_at": "2026-12-19T19:16:40Z",
+  "size": 188070556,
+  "sha256": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1061",
+  "notes": "حالة اللعب على ديسكورد: بروفايلك يعرض انك تلعب HavanaRP"
 }
