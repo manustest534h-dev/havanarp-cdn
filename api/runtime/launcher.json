@@ -1,12 +1,12 @@
 {
-  "version": "4.18.38-v1063",
-  "versionCode": 1063,
-  "tag": "v1063",
-  "name": "HavanaRP 4.18.38",
-  "published_at": "2026-12-20T09:16:58Z",
-  "size": 188108338,
-  "sha256": "81f82fab950072aa8eff776b2f9ca2349659c4b4b44bfda330c917eff0e6579f",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1063/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1063",
-  "notes": "تحديث: تمت إزالة الباتل باس"
+  "version": "4.18.39-v1064",
+  "versionCode": 1064,
+  "tag": "v1064",
+  "name": "HavanaRP 4.18.39",
+  "published_at": "2026-12-20T20:20:34Z",
+  "size": 188281593,
+  "sha256": "9f1ed8653932a91d8a01a75ec061396fc9fcaeadcd11475ff7d0333a9382d7f1",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1064/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1064",
+  "notes": "تحديث جديد"
 }
