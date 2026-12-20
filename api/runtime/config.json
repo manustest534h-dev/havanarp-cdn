@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1107,
-  "str": "4.18.72-admin-f44w",
-  "path": "https://gofile.io/d/IgNeF66s",
+  "version": 1108,
+  "str": "4.18.73-admin-uber",
+  "path": "https://gofile.io/d/aCIwRAld",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/IgNeF66s",
-  "url": "https://gofile.io/d/IgNeF66s",
+  "manual_update_url": "https://gofile.io/d/aCIwRAld",
+  "url": "https://gofile.io/d/aCIwRAld",
   "patches": {}
  },
  "urls": {
