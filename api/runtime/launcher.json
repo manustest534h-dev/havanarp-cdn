@@ -1,12 +1,12 @@
 {
-  "version": "4.18.36-v1061",
-  "versionCode": 1061,
-  "tag": "v1061",
-  "name": "HavanaRP 4.18.36",
-  "published_at": "2026-12-19T19:16:40Z",
-  "size": 188070556,
-  "sha256": "baded3dd4fb5808e55387808856e0825b5cd8144054f97b3e9281a85aeee2274",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1061/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1061",
-  "notes": "حالة اللعب على ديسكورد: بروفايلك يعرض انك تلعب HavanaRP"
+  "version": "4.18.37-v1062",
+  "versionCode": 1062,
+  "tag": "v1062",
+  "name": "HavanaRP 4.18.37",
+  "published_at": "2026-12-20T06:51:34Z",
+  "size": 188108318,
+  "sha256": "8afb1d466757c15c1616dfc4a6f2d5f94684c7227f43f43b9838240e9cc0fab8",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1062/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1062",
+  "notes": "تحديث حماية: نظام جديد ضد الغش"
 }
