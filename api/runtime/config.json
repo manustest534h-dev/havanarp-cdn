@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1118,
-  "str": "4.18.79-admin-fire4",
-  "path": "https://gofile.io/d/5EveYrv2",
+  "version": 1119,
+  "str": "4.18.80-admin-fire5",
+  "path": "https://gofile.io/d/v7Jz2Fot",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/5EveYrv2",
-  "url": "https://gofile.io/d/5EveYrv2",
+  "manual_update_url": "https://gofile.io/d/v7Jz2Fot",
+  "url": "https://gofile.io/d/v7Jz2Fot",
   "patches": {}
  },
  "urls": {
