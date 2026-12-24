@@ -1,0 +1,9 @@
+{
+ "_about": "dl1391 HvDl extra sources: vendor-host game files also from jsDelivr pinned commit (branch fastdl-js), files up to 20 MB. Flat array on purpose (HvDl parser).",
+ "map": [
+  "https://igta-online.my-fastdl.com/ONLINERP/prod/files/",
+  "https://cdn.jsdelivr.net/gh/manustest534h-dev/havanarp-cdn@62b7bdeed16ebfc6c650c6beb046c538527e7e3f/fastdl/",
+  "https://fastly.jsdelivr.net/gh/manustest534h-dev/havanarp-cdn@62b7bdeed16ebfc6c650c6beb046c538527e7e3f/fastdl/",
+  "https://gcore.jsdelivr.net/gh/manustest534h-dev/havanarp-cdn@62b7bdeed16ebfc6c650c6beb046c538527e7e3f/fastdl/"
+ ]
+}
