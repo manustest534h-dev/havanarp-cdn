@@ -1,68 +1,68 @@
 {
-  "config_version": 1,
-  "apk": {
-    "version": 1125,
-    "str": "4.18.50-v1125",
-    "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
-    "auto_update": true,
-    "manual_update": true,
-    "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
-    "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
-    "patches": {
-      "1124": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp-1124-1125.patch",
-        "size": 1298708,
-        "sha256": "fdcf9b019c45247e65441a57fdb1cbf34bb98ab6087951f10488d84359969a9c",
-        "sha256_base": "447da63d21974417f87d9c27324123f487fcd36e854079509646362ad6b964f5",
-        "size_base": 188077576,
-        "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
-        "size_out": 188519671,
-        "to": 1125
-      },
-      "1123": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp-1123-1125.patch",
-        "size": 2964633,
-        "sha256": "dcd7c3a63b9f10b73e43380a22775bb49e9e0781161befe9faac5615d93ea477",
-        "sha256_base": "4ea17e417797be04a84f89e5e6b50b09447f26c23664b1974e0a62d891c13c83",
-        "size_base": 187806895,
-        "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
-        "size_out": 188519671,
-        "to": 1125
-      },
-      "1122": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp-1122-1125.patch",
-        "size": 3115398,
-        "sha256": "e829b3fd79c08eb5e8356c01e4567f95ea3bccf5fae3d9ee583d9230701680ea",
-        "sha256_base": "30a149457c69381af28e4d10d4ec2622c3348b6c923b1048de2e7cfe5836dc9b",
-        "size_base": 187654897,
-        "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
-        "size_out": 188519671,
-        "to": 1125
-      }
-    }
-  },
-  "urls": {
-    "URL_HOST": "https://igta-online.my-fastdl.com/ONLINERP/prod/files",
-    "URL_UPDATE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/update/${version}/update_${version}.json",
-    "URL_NEWS": "news.json",
-    "URL_HELP": "help.json",
-    "URL_ONLINE_API": "https://api.onlinerp.com/v1/servers",
-    "URL_DONATE_API": "https://api.gta-mobile.ru/oldAPI/donate_api.php",
-    "URL_SITE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/runtime",
-    "URL_VK": "https://vk.com/online_samp",
-    "URL_YOUTUBE": "https://www.youtube.com/channel/UCCzB4ySWiZfRvApMU2CTfEA",
-    "URL_INSTAGRAM": "https://www.instagram.com/online_samp",
-    "URL_SUPPORT": "https://vk.me/android_client",
-    "URL_TELEGRAM": "https://t.me/onlinerp_channel",
-    "URL_SHOP": "https://gta-mobile.ru/donate"
-  },
-  "msgs": [],
-  "_admin": {
-    "maintenance": {
-      "enabled": false,
-      "title": "السيرفر تحت الصيانة",
-      "text": "نعتذر، صيانة حالياً",
-      "button": "تم"
-    }
+ "config_version": 1,
+ "apk": {
+  "version": 1125,
+  "str": "4.18.50-v1125",
+  "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
+  "auto_update": true,
+  "manual_update": true,
+  "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1125/HavanaRp.apk",
+  "patches": {
+   "1124": {
+    "url": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/7e341d7a82d387880370d002f48bda6ac0d26168/patch/HavanaRp-1124-1125.patch",
+    "size": 1298708,
+    "sha256": "fdcf9b019c45247e65441a57fdb1cbf34bb98ab6087951f10488d84359969a9c",
+    "sha256_base": "447da63d21974417f87d9c27324123f487fcd36e854079509646362ad6b964f5",
+    "size_base": 188077576,
+    "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
+    "size_out": 188519671,
+    "to": 1125
+   },
+   "1123": {
+    "url": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/7e341d7a82d387880370d002f48bda6ac0d26168/patch/HavanaRp-1123-1125.patch",
+    "size": 2964633,
+    "sha256": "dcd7c3a63b9f10b73e43380a22775bb49e9e0781161befe9faac5615d93ea477",
+    "sha256_base": "4ea17e417797be04a84f89e5e6b50b09447f26c23664b1974e0a62d891c13c83",
+    "size_base": 187806895,
+    "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
+    "size_out": 188519671,
+    "to": 1125
+   },
+   "1122": {
+    "url": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/7e341d7a82d387880370d002f48bda6ac0d26168/patch/HavanaRp-1122-1125.patch",
+    "size": 3115398,
+    "sha256": "e829b3fd79c08eb5e8356c01e4567f95ea3bccf5fae3d9ee583d9230701680ea",
+    "sha256_base": "30a149457c69381af28e4d10d4ec2622c3348b6c923b1048de2e7cfe5836dc9b",
+    "size_base": 187654897,
+    "sha256_out": "38e1d0a9a7a971f2a718fe141dfe95d1dd691ba356e920826934d97481d5d68b",
+    "size_out": 188519671,
+    "to": 1125
+   }
   }
+ },
+ "urls": {
+  "URL_HOST": "https://igta-online.my-fastdl.com/ONLINERP/prod/files",
+  "URL_UPDATE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/update/${version}/update_${version}.json",
+  "URL_NEWS": "news.json",
+  "URL_HELP": "help.json",
+  "URL_ONLINE_API": "https://api.onlinerp.com/v1/servers",
+  "URL_DONATE_API": "https://api.gta-mobile.ru/oldAPI/donate_api.php",
+  "URL_SITE": "https://raw.githubusercontent.com/manustest534h-dev/havanarp-cdn/main/api/runtime",
+  "URL_VK": "https://vk.com/online_samp",
+  "URL_YOUTUBE": "https://www.youtube.com/channel/UCCzB4ySWiZfRvApMU2CTfEA",
+  "URL_INSTAGRAM": "https://www.instagram.com/online_samp",
+  "URL_SUPPORT": "https://vk.me/android_client",
+  "URL_TELEGRAM": "https://t.me/onlinerp_channel",
+  "URL_SHOP": "https://gta-mobile.ru/donate"
+ },
+ "msgs": [],
+ "_admin": {
+  "maintenance": {
+   "enabled": false,
+   "title": "السيرفر تحت الصيانة",
+   "text": "نعتذر، صيانة حالياً",
+   "button": "تم"
+  }
+ }
 }
