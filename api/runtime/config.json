@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1121,
-  "str": "4.18.82-admin-ucm",
-  "path": "https://gofile.io/d/yp9n0ZWX",
+  "version": 1122,
+  "str": "4.18.83-admin-mag",
+  "path": "https://gofile.io/d/bTHVrHY8",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/yp9n0ZWX",
-  "url": "https://gofile.io/d/yp9n0ZWX",
+  "manual_update_url": "https://gofile.io/d/bTHVrHY8",
+  "url": "https://gofile.io/d/bTHVrHY8",
   "patches": {}
  },
  "urls": {
