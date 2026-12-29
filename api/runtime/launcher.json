@@ -1,12 +1,12 @@
 {
-  "version": "4.18.52-v1128",
-  "versionCode": 1128,
-  "tag": "v1128",
-  "name": "HavanaRP 4.18.52",
-  "published_at": "2026-12-28T13:39:23Z",
-  "size": 188854451,
-  "sha256": "fb2fbbdf57e96e331133d712d2ff82268deeed8ebeaddf4df31bf102c47d5cc6",
-  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1128/HavanaRp.apk",
-  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1128",
+  "version": "4.18.53-v1129",
+  "versionCode": 1129,
+  "tag": "v1129",
+  "name": "HavanaRP 4.18.53",
+  "published_at": "2026-12-29T15:58:24Z",
+  "size": 189030963,
+  "sha256": "b9fe1d590d676db94fb2278c93ae587d52a6d2561946da376fd5338a2e6f589d",
+  "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1129/HavanaRp.apk",
+  "release_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/tag/v1129",
   "notes": "تحديث جديد"
 }
