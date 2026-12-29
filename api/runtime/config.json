@@ -1,13 +1,13 @@
 {
  "config_version": 1,
  "apk": {
-  "version": 1123,
-  "str": "4.18.84-admin-port",
-  "path": "https://gofile.io/d/xE6EjHVk",
+  "version": 1124,
+  "str": "4.18.85-admin-drone",
+  "path": "https://gofile.io/d/TmvMJh6d",
   "auto_update": false,
   "manual_update": true,
-  "manual_update_url": "https://gofile.io/d/xE6EjHVk",
-  "url": "https://gofile.io/d/xE6EjHVk",
+  "manual_update_url": "https://gofile.io/d/TmvMJh6d",
+  "url": "https://gofile.io/d/TmvMJh6d",
   "patches": {}
  },
  "urls": {

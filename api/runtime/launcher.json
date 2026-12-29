@@ -1,9 +1,9 @@
 {
- "version": "4.18.84-admin-port",
- "versionCode": 1123,
- "tag": "admin-1123",
- "name": "HavanaRP ADMIN 4.18.84-admin-port",
- "url": "https://gofile.io/d/xE6EjHVk",
- "release_url": "https://gofile.io/d/xE6EjHVk",
+ "version": "4.18.85-admin-drone",
+ "versionCode": 1124,
+ "tag": "admin-1124",
+ "name": "HavanaRP ADMIN 4.18.85-admin-drone",
+ "url": "https://gofile.io/d/TmvMJh6d",
+ "release_url": "https://gofile.io/d/TmvMJh6d",
  "notes": "ADMIN/TEST build - server 195.18.27.226:2402"
 }
