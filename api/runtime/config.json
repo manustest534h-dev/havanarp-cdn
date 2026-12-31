@@ -1,43 +1,43 @@
 {
   "config_version": 1,
   "apk": {
-    "version": 1134,
-    "str": "4.18.58-v1134",
-    "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp.apk",
+    "version": 1137,
+    "str": "4.18.59-v1137",
+    "path": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp.apk",
     "auto_update": true,
     "manual_update": true,
-    "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp.apk",
-    "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp.apk",
+    "manual_update_url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp.apk",
+    "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp.apk",
     "patches": {
+      "1134": {
+        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp-1134-1137.patch",
+        "size": 3118934,
+        "sha256": "ea703222f344cd957c59dd83d80bb957a014621d4456661d122880210548f261",
+        "sha256_base": "00971bef963b1d93d70452566d87dca7fb37ee6894cdc5285cb49fd8d1724db6",
+        "size_base": 188539958,
+        "sha256_out": "fe0e6b37856b28a0d748e2dd86286ce575ed021f47e2dd3a449640077090330e",
+        "size_out": 188557037,
+        "to": 1137
+      },
       "1133": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp-1133-1134.patch",
-        "size": 721719,
-        "sha256": "e1037c5103c7a9c5271a3b295ca0f583f3d45ee0828f459b59d394c90adaec25",
+        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp-1133-1137.patch",
+        "size": 3118914,
+        "sha256": "af6443afa6e5cbf5f025c03337159add9b698fb27d58d38dfcfd9eb8d0e3e84a",
         "sha256_base": "e507e6759c7d91f7e90e628571215b3d170e91930be4533216312ad9eb98372b",
         "size_base": 188451369,
-        "sha256_out": "00971bef963b1d93d70452566d87dca7fb37ee6894cdc5285cb49fd8d1724db6",
-        "size_out": 188539958,
-        "to": 1134
+        "sha256_out": "fe0e6b37856b28a0d748e2dd86286ce575ed021f47e2dd3a449640077090330e",
+        "size_out": 188557037,
+        "to": 1137
       },
       "1132": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp-1132-1134.patch",
-        "size": 3929138,
-        "sha256": "44700dde07a1af05234fd5a35b14f6252d0e7bda8427494f4da8e802b68ca636",
+        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1137/HavanaRp-1132-1137.patch",
+        "size": 4229730,
+        "sha256": "199f2ef17ae8f4a7f726a9e621489bd1e5f807e840450ce72e9c42614842cd86",
         "sha256_base": "fd1fa230861310dbd91c36365b72760e7ac3ce0f356d455440e8ca09e013e536",
         "size_base": 189071487,
-        "sha256_out": "00971bef963b1d93d70452566d87dca7fb37ee6894cdc5285cb49fd8d1724db6",
-        "size_out": 188539958,
-        "to": 1134
-      },
-      "1131": {
-        "url": "https://github.com/manustest534h-dev/havanarp-cdn/releases/download/v1134/HavanaRp-1131-1134.patch",
-        "size": 3929138,
-        "sha256": "2f9417b58ab8bcdb7909ed9d6f34aa1b4a2a546a0f7e223e3acd3ea1010a0fc4",
-        "sha256_base": "dee90388bc89d77835d3b801e8b40a6227f51835cdfc1eccd20f98fd8628b201",
-        "size_base": 189025349,
-        "sha256_out": "00971bef963b1d93d70452566d87dca7fb37ee6894cdc5285cb49fd8d1724db6",
-        "size_out": 188539958,
-        "to": 1134
+        "sha256_out": "fe0e6b37856b28a0d748e2dd86286ce575ed021f47e2dd3a449640077090330e",
+        "size_out": 188557037,
+        "to": 1137
       }
     }
   },
